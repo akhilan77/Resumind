@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # AI Resume Analyzer
 
 An AI-powered resume analyzer that helps you optimize your resume by comparing it to a job description. Get an instant match score and personalized feedback to improve your chances of landing the job!
@@ -144,3 +145,7 @@ This project is open-source and available under the [MIT License](LICENSE).
 
 **Akhilan T K**
 GitHub: [@akhilan77](https://github.com/akhilan77)
+=======
+# Resumind
+AI Resume Analyzer – Web app &amp; API that parses resumes (PDF/DOCX), extracts skills, experience, education using NLP, scores job fit, suggests improvements, and generates summaries. Includes ATS integration, batch processing, REST API, CLI, webhooks, React/Vite frontend, and OpenAI-powered insights.
+>>>>>>> 688c18211e714e53e7d4df13b3a9850f710ba4b3
